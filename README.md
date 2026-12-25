@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/pixel-banner.svg" width="100%" alt="Project-XAlpha — pixel banner"/>
+<img src="./assets/pixel-banner-v2.svg" width="100%" alt="Project-XAlpha — pixel banner"/>
 
 <br/>
 
