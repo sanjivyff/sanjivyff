@@ -1,14 +1,14 @@
 <div align="center">
 
-<img src="./assets/pixel-banner.svg" width="100%" alt="sanjivyff — pixel banner"/>
+<img src="./assets/pixel-banner.svg" width="100%" alt="Project-XAlpha — pixel banner"/>
 
 <br/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=VT323&size=28&duration=2600&pause=900&color=00E5FF&center=true&vCenter=true&width=720&lines=Hello+World%2C+I%27m+sanjivyff+%F0%9F%91%BE;I+build+small%2C+fast%2C+offline-first+tools;Rust+%2B+Termux+%2B+Local+AI;No+API+key+needed+%E2%9A%A1;Press+Start+to+explore+my+projects+%F0%9F%8E%AE)](https://github.com/sanjivyff)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=VT323&size=28&duration=2600&pause=900&color=00E5FF&center=true&vCenter=true&width=720&lines=Hello+World%2C+I%27m+Project-XAlpha+%F0%9F%91%BE;I+build+small%2C+fast%2C+offline-first+tools;Rust+%2B+Termux+%2B+Local+AI;No+API+key+needed+%E2%9A%A1;Press+Start+to+explore+my+projects+%F0%9F%8E%AE)](https://github.com/Project-XAlpha)
 
-![Profile Views](https://komarev.com/ghpvc/?username=sanjivyff&style=flat-square&color=00e5ff&label=PLAYER+VIEWS)
-[![GitHub followers](https://img.shields.io/github/followers/sanjivyff?style=flat-square&color=b388ff&labelColor=0a0e1a&label=FOLLOWERS)](https://github.com/sanjivyff?tab=followers)
-[![GitHub stars](https://img.shields.io/github/stars/sanjivyff?style=flat-square&color=ffea00&labelColor=0a0e1a&label=STARS)](https://github.com/sanjivyff?tab=repositories)
+![Profile Views](https://komarev.com/ghpvc/?username=Project-XAlpha&style=flat-square&color=00e5ff&label=PLAYER+VIEWS)
+[![GitHub followers](https://img.shields.io/github/followers/Project-XAlpha?style=flat-square&color=b388ff&labelColor=0a0e1a&label=FOLLOWERS)](https://github.com/Project-XAlpha?tab=followers)
+[![GitHub stars](https://img.shields.io/github/stars/Project-XAlpha?style=flat-square&color=ffea00&labelColor=0a0e1a&label=STARS)](https://github.com/Project-XAlpha?tab=repositories)
 
 </div>
 
@@ -18,7 +18,7 @@
 
 ```text
 ╔══════════════════════════════════════════════════════════════╗
-║  PLAYER      : sanjivyff                                     ║
+║  PLAYER      : Project-XAlpha                                     ║
 ║  CLASS       : Builder / Tinkerer                            ║
 ║  MAIN WEAPON : Rust 🦀                                       ║
 ║  BASE        : Termux terminal                               ║
@@ -92,16 +92,16 @@ JavaScript      ████████████░░░░░░░░  In
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=sanjivyff&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0a0e1a&title_color=00e5ff&icon_color=00ff9d&text_color=ffffff" alt="GitHub stats"/>
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sanjivyff&layout=compact&theme=tokyonight&hide_border=true&bg_color=0a0e1a&title_color=00e5ff&text_color=ffffff" alt="Top languages"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=Project-XAlpha&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0a0e1a&title_color=00e5ff&icon_color=00ff9d&text_color=ffffff" alt="GitHub stats"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Project-XAlpha&layout=compact&theme=tokyonight&hide_border=true&bg_color=0a0e1a&title_color=00e5ff&text_color=ffffff" alt="Top languages"/>
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=sanjivyff&theme=tokyonight&hide_border=true&background=0a0e1a&ring=00e5ff&fire=ff4081&currStreakLabel=00ff9d" alt="GitHub streak"/>
+<img src="https://streak-stats.demolab.com?user=Project-XAlpha&theme=tokyonight&hide_border=true&background=0a0e1a&ring=00e5ff&fire=ff4081&currStreakLabel=00ff9d" alt="GitHub streak"/>
 
 <br/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=sanjivyff&theme=tokyonight&no-frame=true&no-bg=true&column=7" alt="GitHub trophies"/>
+<img src="https://github-profile-trophy.vercel.app/?username=Project-XAlpha&theme=tokyonight&no-frame=true&no-bg=true&column=7" alt="GitHub trophies"/>
 
 </div>
 
@@ -114,12 +114,13 @@ JavaScript      ████████████░░░░░░░░  In
 <div align="center">
 
 ```text
-  ███████╗ █████╗ ███╗   ██╗     ██╗██╗   ██╗███████╗███████╗
-  ██╔════╝██╔══██╗████╗  ██║     ██║██║   ██║██╔════╝██╔════╝
-  ███████╗███████║██╔██╗ ██║     ██║██║   ██║█████╗  █████╗  
-  ╚════██║██╔══██║██║╚██╗██║██   ██║╚██╗ ██╔╝██╔══╝  ██╔══╝  
-  ███████║██║  ██║██║ ╚████║╚█████╔╝ ╚████╔╝ ██║     ██║     
-  ╚══════╝╚═╝  ╚═╝╚═╝  ╚═══╝ ╚════╝   ╚═══╝  ╚═╝     ╚═╝     
+  ██████╗ ██████╗  ██████╗      ██╗███████╗ ██████╗████████╗
+  ██╔══██╗██╔══██╗██╔═══██╗     ██║██╔════╝██╔════╝╚══██╔══╝
+  ██████╔╝██████╔╝██║   ██║     ██║█████╗  ██║        ██║   
+  ██╔═══╝ ██╔══██╗██║   ██║██   ██║██╔══╝  ██║        ██║   
+  ██║     ██║  ██║╚██████╔╝╚█████╔╝███████╗╚██████╗   ██║   
+  ╚═╝     ╚═╝  ╚═╝ ╚═════╝  ╚════╝ ╚══════╝ ╚═════╝   ╚═╝   
+                    A L P H A
 ```
 
 **👾 Building in public, one small project at a time. Thanks for visiting! 👾**
