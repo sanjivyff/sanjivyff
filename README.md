@@ -14,65 +14,62 @@
 
 <img src="./assets/pixel-divider.svg" width="100%" alt="pixel divider"/>
 
-## 🕹️ PLAYER PROFILE
+## 🕹️ PLAYER PROFILE — ABOUT ME
 
 ```text
 ╔══════════════════════════════════════════════════════════════╗
-║  PLAYER      : Project-XAlpha                                     ║
-║  CLASS       : Builder / Tinkerer                            ║
+║  PLAYER      : Project-XAlpha                                ║
+║  CLASS       : AI Builder / Inventor                         ║
 ║  MAIN WEAPON : Rust 🦀                                       ║
-║  BASE        : Termux terminal                               ║
-║  SPECIAL     : Local AI — runs on-device, no cloud           ║
+║  BASE        : One potato phone 📱🥔                         ║
+║  SPECIAL     : Making impossible things run anyway           ║
 ║  STYLE       : Single-file · No bloat · Works offline        ║
-║  MOTTO       : If it's simple, it shouldn't need a server    ║
+║  MOTTO       : If it doesn't exist, build it                  ║
 ╚══════════════════════════════════════════════════════════════╝
 ```
 
-- 🔭 **Currently building:** **Project-slim-3** — a local AI assistant in single-file Rust
-- 🌱 **Currently learning:** Rust deeply, and how neural networks work from scratch
-- ⚡ **Superpower:** Making useful software with tiny tools and zero API keys
-- 🎯 **Goal:** Prove that small, fast, offline-first software can do big jobs
-- 💬 **Ask me about:** Rust, Termux, local LLMs, Android apps, offline-first design
+### 🧠 01 — I build AI, and things that never existed
 
-<img src="./assets/pixel-divider.svg" width="100%" alt="pixel divider"/>
+I'm interested in **AI** — not just using it, but **building my own**.
+My own AI assistants, my own home-server experiments, and tools
+that didn't exist before I made them.
 
-## 🎒 INVENTORY — TECH STACK
+> If nobody has built it yet, that's not a problem. That's the quest. 🗺️
 
-<div align="center">
+### 🥔 02 — One potato phone. That's the whole setup.
 
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Termux](https://img.shields.io/badge/Termux-000000?style=flat-square&logo=termux&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+I have **only one phone, with potato specifications** 📱🥔
+No big PC. No powerful laptop. No cloud server.
 
-<br/>
+How is all of this running on it?
+**Honestly... I also don't know.** 😅
 
-<img src="https://skillicons.dev/icons?i=rust,py,js,android,linux,git,github,vscode&theme=dark" alt="skill icons"/>
-
-</div>
-
-| Slot | Items |
-|---|---|
-| ⚔️ **Languages** | Rust · Python · JavaScript |
-| 🛡️ **Environment** | Termux on Android · Linux |
-| 🧠 **AI** | Qwen via mistral.rs · Local LLMs · Neural nets from scratch |
-| 📱 **Mobile** | Android APKs · Floating overlays · Offline-first apps |
-| 🧰 **Tools** | Git · GitHub · Terminal UIs · Single-file builds |
-
-## 🌳 SKILL TREE
+But it runs — local AI, Rust tools, Android apps, terminal UIs —
+all squeezed onto one small phone, offline, with no API key.
 
 ```text
-Rust            ██████████████████░░  Building real tools
-Termux / Linux  █████████████████░░░  Daily driver
-Local AI / LLMs ████████████████░░░░  On-device inference
-Python          ██████████████░░░░░░  Scripts & neural nets
-Android / APK   █████████████░░░░░░░  Apps & overlays
-JavaScript      ████████████░░░░░░░░  Interactive web labs
+  HARDWARE  : 1x potato phone 🥔
+  BUDGET    : ₹0 for APIs
+  CLOUD     : Nope
+  RESULT    : It works anyway ⚡
 ```
+
+### 🦀 03 — Rust is the future
+
+I believe **Rust** is the right weapon for what's coming —
+upcoming **AI projects**, and basically **any type of app**:
+fast, safe, small, and it runs almost anywhere.
+
+So I build with it: AI assistants, terminal tools, game boosters,
+offline apps — **Rust first, always.** 🦀
+
+| 🎮 Stat | Value |
+|---|---|
+| 🧠 **Interest** | AI · Building my own AI · Home-server experiments |
+| 💡 **Mission** | Create things that never existed |
+| 🥔 **Setup** | One potato phone — how it runs, I also don't know |
+| 🦀 **Weapon** | Rust — for AI projects and every type of app |
+| ⚡ **Rule** | No API key · No cloud · No bloat · Offline-first |
 
 <img src="./assets/pixel-divider.svg" width="100%" alt="pixel divider"/>
 
