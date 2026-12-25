@@ -36,58 +36,6 @@
 
 <img src="./assets/pixel-divider.svg" width="100%" alt="pixel divider"/>
 
-## 🎮 MAIN QUESTS — WHAT I'M BUILDING
-
-### 🤖 Project-slim-3 — *Local AI Assistant*
-> An AI assistant in **single-file Rust** for Termux. No Cargo, no crates, no API key.
-
-- 🧠 Brain: **Qwen2.5-Coder 1.5B** running locally via **mistral.rs**
-- 📶 Checks Wi-Fi status and lists connected devices
-- 🗣️ Talks back with voice greetings and text-to-speech
-- 🖥️ Terminal UI, agent mode, and a flow-style brain view — all in the terminal
-- 🎭 Cyan mask opening animation, white eyes flickering in the dark
-
-`Rust` `Termux` `mistral.rs` `Qwen` `Local AI` `TUI`
-
-### 📚 Slim Study — *Offline Study App*
-> A no-ads, fully offline study app. Zero permissions, zero tracking.
-
-- 📖 Chapters with quick revision points and mark-as-done tracking
-- ❓ MCQs with explanations, plus a formula bank
-- ⏱️ Built-in 25-minute focus timer
-- 🎨 Accent themes and adjustable font size
-
-`Android` `Offline` `No Ads` `Zero Permissions`
-
-### 🚀 Game Booster — *Performance Tool*
-> A game booster in Rust with an Android APK and floating overlay.
-
-- 📊 Live CPU / RAM / battery / temperature / FPS stats
-- ⚡ Boost modes: MAX, Balanced, Saver
-- 🎮 Game launcher with Do-Not-Disturb and overlay toggles
-
-`Rust` `Android` `APK` `Overlay` `Performance`
-
-### 🧠 AI Brain From Scratch — *Learning by Building*
-> Understanding AI by building it, not just using it.
-
-- 🔢 A tiny neural network in **pure Python** — no libraries
-- 📉 Learns XOR from its own mistakes: error `1.0774 → 0.0015`
-- 🪜 Level by level: logic brain → neural brain → next, a tiny Transformer
-
-`Python` `Neural Networks` `From Scratch`
-
-### 🔬 Simulation Lab — *Interactive Science*
-> Hands-on science experiments you can run, adjust, and practise.
-
-- ⚗️ Titration, Ohm's law, mirrors & lenses, pendulum, pH, salt analysis
-- 🎯 Auto mode, test-me mode, and exam-mode practice with mistake hints
-- 🃏 Flashcards and a formula bank for quick revision
-
-`JavaScript` `3D` `Education` `Interactive`
-
-<img src="./assets/pixel-divider.svg" width="100%" alt="pixel divider"/>
-
 ## 🎒 INVENTORY — TECH STACK
 
 <div align="center">
@@ -127,14 +75,6 @@ JavaScript      ████████████░░░░░░░░  In
 ```
 
 <img src="./assets/pixel-divider.svg" width="100%" alt="pixel divider"/>
-
-## 🏆 ACHIEVEMENTS UNLOCKED
-
-- 🏅 **No API Key Needed** — built an AI assistant that runs 100% locally
-- 🏅 **Single-File Warrior** — a full agent + TUI in one Rust file, zero crates
-- 🏅 **Offline First** — shipped apps with zero permissions and no internet
-- 🏅 **Brain Builder** — taught a neural network to learn XOR from scratch
-- 🏅 **Pixel Profile** — this very page, designed block by block 👾
 
 ## 🗺️ QUEST LOG — ROADMAP
 
